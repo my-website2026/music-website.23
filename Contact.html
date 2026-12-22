@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>संपर्क करें - Music World</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: lightblue ;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;linear-gradient
+            min-height: 100vh;
+            color: linear-gradient;
+        }
+        .contact-container {
+            background: linear-gradient ;
+            backdrop-filter: blur(12px);
+            max-width: 520px;
+            width: 100%;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px ;
+            border: 1px ;
+        }
+        .contact-header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .contact-header h2 {
+            color :  purple;
+     text-align: ;
+     font-size: 30px;
+     text-shadow: 2px 2px white ;
+     font-weight : bold;
+
+        }
+        .contact-header p {
+             color :  white; 
+          font-size: 18px; 
+
+            line-height: 1.5;
+        }
+        .promo-banner {
+            background:  lightblue;
+            border-left: 4px solid ;s
+            padding: 12px 15px;
+            border-radius: 8px;
+            font-size: 20px;
+            margin-bottom: 22px;
+            color: #f8efba;
+        }
+        .form-group {
+            margin-bottom: 10px;
+        }
+        .form-group label {
+            display: white;
+            margin-bottom: 6px;
+            color: white;
+            font-weight: 500;
+            font-size: 14px;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 14px;
+            background:  blake;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            font-size: 14px;
+            color: blake;
+            box-sizing: border-box;
+            transition: all 0.3s ease;
+        }
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: blake;
+        }
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+         outline: none;
+        }
+        .form-group select option {
+            background-color: white;
+            color:  blake;
+        }
+        .submit-btn {
+            width: 100%;
+            background:white;
+            color: blake;
+            border: none;
+            padding: 14px;
+            font-size: 20px;
+            font-weight: bold;
+             font-weight : bold;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.3s;
+            letter-spacing: 0.5px;
+        }
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 18px 10px ;
+        }
+        .social-links {
+            text-align: center;
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 1px;
+            font-size: 18px;
+            color: blake;
+        }
+        .social-links a {
+            color: blake;
+            text-decoration: none;
+            margin: 8px;
+            font-weight: 600;
+        }
+        .social-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="contact-container">
+    <div class="contact-header">
+        <h2> सुरों की दुनिया से जुड़ें</h2>
+        <p>पसंदीदा गाने की फरमाइश करनी हो, या अपना गाना रिलीज करना हो—हमें संदेश भेजें!</p>
+    </div>
+
+    
+ 
+    <form action="#" method="POST">
+        <div class="form-group">
+            <label for="name">आपका नाम या आर्टिस्ट नाम *</label>
+            <input type="text" id="name" name="name" placeholder="अपना नाम लिखें..." required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">आपका ईमेल *</label>
+            <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="category">आप किस विषय में बात करना चाहते हैं?</label>
+            <select id="category" name="category">
+                <option value="song_request">पसंदीदा गाने की फरमाइश (Song Request)</option>
+                <option value="submit_music">अपना खुद का गाना/ट्रैक भेजना है</option>
+                <option value="broken_link"> गाना प्ले नहीं हो रहा / लिंक की समस्या</option>
+                <option value="copyright"> कॉपीराइट या क्रेडिट से जुड़ा सवाल</option>
+                <option value="promotion">म्यूजिक प्रमोशन या विज्ञापन (Ads)</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="message">आपका संदेश या गाने का लिंक *</label>
+            <textarea id="message" name="message" rows="4" placeholder="गाने का नाम, सिंगर का नाम या अपना संदेश यहाँ लिखें..." required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">मैसेज भेजें </button>
+
+    </form>
+
+    <div class="social-links">
+        <p>सीधा ईमेल: <a href="jyotimaraiya6@gmail.com" >music@aapkisite.com</a>
+<a href="https://wa.me/ 19 9764106586?text=Hello%20Joti"
+targrt="-blank"> Message me on whatsApp</a>
+
+</p>
+        <p>हमें फॉलो करें: 
+            <a href="https://www.youtube.com">YouTube</a> | 
+            <a href="https://help.instagram.com">Instagram</a> | 
+           
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
